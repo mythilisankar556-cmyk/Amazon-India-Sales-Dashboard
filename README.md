@@ -50,11 +50,11 @@ The dashboard presents important business metrics and insights through charts, K
 
 
 
-&#x20;4. Project Objectives
+4. Project Objectives
 
 
 
-&#x20;Objective 1: Overall Sales \& Profit Performance
+Objective 1: Overall Sales \& Profit Performance
 
 \- Total Sales
 
@@ -72,7 +72,7 @@ The dashboard presents important business metrics and insights through charts, K
 
 
 
-&#x20;Objective 2: Category \& Product Performance
+Objective 2: Category \& Product Performance
 
 \- Category-wise Sales
 
@@ -84,7 +84,7 @@ The dashboard presents important business metrics and insights through charts, K
 
 
 
-&#x20;Objective 3: Order Status \& Revenue Analysis
+Objective 3: Order Status \& Revenue Analysis
 
 \- Delivered Orders
 
@@ -102,7 +102,7 @@ The dashboard presents important business metrics and insights through charts, K
 
 
 
-&#x20;Objective 4: Payment, Fulfilment \& Geographic Performance
+Objective 4: Payment, Fulfilment \& Geographic Performance
 
 \- Sales \& Profit by Payment Method
 
@@ -116,7 +116,7 @@ The dashboard presents important business metrics and insights through charts, K
 
 
 
-&#x20;5. Key Performance Indicators
+5. Key Performance Indicators
 
 
 
@@ -137,24 +137,23 @@ The dashboard presents important business metrics and insights through charts, K
 | Profit Margin | 21.29% |
 
 
+6. Key Business Findings
 
-&#x20;6. Key Business Findings
+ 1.Sales Performance: Total sales reached approximately ₹15.58 crore.
 
-&#x20;  1.Sales Performance: Total sales reached approximately ₹15.58 crore.
+ 2.Profitability: The business generated approximately ₹3.32 crore in profit with a 21.29% profit margin.
 
-&#x20;  2.Profitability: The business generated approximately ₹3.32 crore in profit with a 21.29% profit margin.
+ 3.Product Demand: A total of 24,926 units were sold.
 
-&#x20;  3.Product Demand: A total of 24,926 units were sold.
+ 4.Average Order Value: The average order value was approximately ₹15,579.
 
-&#x20;  4.Average Order Value: The average order value was approximately ₹15,579.
+ 5.Delivery Performance: 81.47% of orders had Delivered status.
 
-&#x20;  5.Delivery Performance: 81.47% of orders had Delivered status.
-
-&#x20;  6.Order Issues: Returns and cancellations together accounted for 9.85% of total orders.
-
+ 6.Order Issues: Returns and cancellations together accounted for 9.85% of total orders.
 
 
-&#x20;7. Interactive Dashboard Features
+
+7. Interactive Dashboard Features
 
 
 
@@ -176,7 +175,7 @@ These filters allow users to explore business performance across different categ
 
 
 
-&#x20;8. Business Recommendations
+8. Business Recommendations
 
 
 
@@ -188,7 +187,7 @@ These filters allow users to explore business performance across different categ
 
 
 
-&#x20;9. Project Folder Structure
+9. Project Folder Structure
 
 
 
@@ -216,15 +215,15 @@ Amazon-India-Sales-Dashboard/
 
 └── screenshots/
 
-&#x20;   ├── dashboard.png
+  ├── dashboard.png
 
-&#x20;   └── dashboard.pdf
+  └── dashboard.pdf
 
 ```
 
 
 
-&#x20;10. How to Use the Dashboard
+10. How to Use the Dashboard
 
 
 
@@ -240,7 +239,7 @@ Amazon-India-Sales-Dashboard/
 
 
 
-&#x20;11. Limitations
+11. Limitations
 
 \- The analysis is based on the available dataset.
 
@@ -250,7 +249,7 @@ Amazon-India-Sales-Dashboard/
 
 
 
-&#x20;12. Conclusion
+12. Conclusion
 
 
 
