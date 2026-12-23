@@ -1,8 +1,8 @@
 # AMAZON INDIA | SALES, PROFIT & BUSINESS PERFORMANCE ANALYSIS
 
-An Interactive Sales Analysis Dashboard using Microsoft Excel
+**An Interactive Sales Analysis Dashboard using Microsoft Excel**
 
- Project Information
+## Project Information
 
 | Detail | Description |
 |---|---|
@@ -11,27 +11,29 @@ An Interactive Sales Analysis Dashboard using Microsoft Excel
 | Developed By | Mythili U |
 | Tool Used | Microsoft Excel |
 
- 1. Project Overview
+## 1. Project Overview
 
-This project focuses on analyzing Amazon India sales data using Microsoft Excel. An interactive dashboard was developed to understand overall sales, profitability, product performance, order status, payment methods, fulfilment methods, and geographic performance.
+This project focuses on analyzing Amazon India sales data to understand business performance through sales, profit, products, customer orders, payment methods, fulfilment methods, and geographic performance.
 
-The dashboard presents important business metrics and insights through KPI cards, Pivot Tables, Pivot Charts, and interactive slicers.
+An interactive dashboard was developed using Microsoft Excel to convert raw sales data into meaningful business insights. It helps users understand key performance indicators and identify important business trends.
 
- Dashboard Preview
+## 2. Dashboard Preview
 
 ![Amazon India Sales Dashboard](Screenshot/dashboard.png)
 
 [View Dashboard PDF](Screenshot/dashboard.pdf)
 
-2. Dataset Information
+## 3. Dataset Information
 
-- Total Records: 10,000 orders
-- Total Columns: 13
-- Date Range: January 2024 – August 2026
-- Geographic Coverage: 10 States
-- Product Categories: 5
+- **Total Records:** 10,000 orders
+- **Total Columns:** 13
+- **Date Range:** January 2024 – August 2026
+- **Geographic Coverage:** 10 States
+- **Product Categories:** 5
 
-3. Tools & Technologies
+The dataset contains information about orders, sales, profit, products, payment methods, fulfilment methods, and order status.
+
+## 4. Tools & Technologies
 
 - Microsoft Excel
 - Pivot Tables
@@ -40,46 +42,41 @@ The dashboard presents important business metrics and insights through KPI cards
 - Slicers and Timeline
 - Data Visualization
 
-4. Project Objectives
+## 5. Project Objectives
 
-Objective 1: Overall Sales & Profit Performance
+### Objective 1: Overall Sales & Profit Performance
 
-- Total Sales
-- Total Profit
-- Total Orders
-- Total Units Sold
-- Average Order Value (AOV)
-- Profit Margin
-- Monthly Sales & Profit Trend
+- Analyze Total Sales and Total Profit.
+- Calculate Total Orders and Units Sold.
+- Calculate Average Order Value (AOV).
+- Analyze Profit Margin.
+- Identify Monthly Sales and Profit Trends.
 
-Objective 2: Category & Product Performance
+### Objective 2: Category & Product Performance
 
-- Category-wise Sales
-- Category-wise Profit
-- Category-wise Units Sold
-- Top 10 Products by Sales
+- Analyze Category-wise Sales.
+- Compare Category-wise Profit.
+- Analyze Units Sold by Category.
+- Identify Top 10 Products by Sales.
 
-Objective 3: Order Status & Revenue Analysis
+### Objective 3: Order Status & Revenue Analysis
 
-- Delivered Orders
-- Shipped Orders
-- Returned Orders
-- Cancelled Orders
-- Return Rate
-- Cancellation Rate
-- Category-wise Returns & Cancellations
+- Analyze Delivered, Shipped, Returned, and Cancelled Orders.
+- Calculate Return Rate.
+- Calculate Cancellation Rate.
+- Analyze Category-wise Returns and Cancellations.
 
-Objective 4: Payment, Fulfilment & Geographic Performance
+### Objective 4: Payment, Fulfilment & Geographic Performance
 
-- Sales & Profit by Payment Method
-- Sales & Profit by Fulfilment Method
-- State-wise Sales
-- State-wise Profit
-- State-wise Orders
+- Analyze Sales and Profit by Payment Method.
+- Analyze Sales and Profit by Fulfilment Method.
+- Identify State-wise Sales.
+- Analyze State-wise Profit.
+- Compare State-wise Orders.
 
-5. Key Performance Indicators
+## 6. Key Performance Indicators (KPIs)
 
-| KPI | Result |
+| KPI | Value |
 |---|---:|
 | Total Sales | ₹15.58 Crore |
 | Total Profit | ₹3.32 Crore |
@@ -88,34 +85,35 @@ Objective 4: Payment, Fulfilment & Geographic Performance
 | Average Order Value | ₹15,579 |
 | Profit Margin | 21.29% |
 
-6. Key Business Findings
+## 7. Key Business Findings
 
-1. Sales Performance: Total sales reached approximately ₹15.58 crore.
-2. Profitability: The business generated approximately ₹3.32 crore in profit with a 21.29% profit margin.
-3. Product Demand: A total of 24,926 units were sold.
-4. Average Order Value: The average order value was approximately ₹15,579.
-5. Delivery Performance: 81.47% of orders had Delivered status.
-6. Order Issues: Returns and cancellations together accounted for 9.85% of total orders.
+1. The dataset recorded approximately ₹15.58 Crore in total sales.
+2. Total profit was approximately ₹3.32 Crore, with a profit margin of 21.29%.
+3. A total of 24,926 units were sold across the recorded orders.
+4. The Average Order Value was approximately ₹15,579.
+5. Delivered orders accounted for 81.47% of total orders.
+6. Returns and cancellations together accounted for 9.85% of total orders.
 
-7. Interactive Dashboard Features
+## 8. Interactive Dashboard Features
 
-The dashboard includes five interactive filters:
+The dashboard includes interactive filters to explore business performance:
 
-- Category
+- Category Filter
 - Order Month Timeline
-- State
-- Fulfilment
-- Payment Method
+- State Filter
+- Fulfilment Filter
+- Payment Method Filter
 
-These filters allow users to explore business performance across different categories, time periods, states, and order methods.
+Users can select different filters and observe the corresponding changes in KPI values and charts.
 
-8. Business Recommendations
+## 9. Business Recommendations
 
-- Monitor return and cancellation trends to identify operational improvement opportunities.
-- Analyze monthly sales and profit trends for better business planning.
-- Evaluate state-wise and payment-wise performance to identify growth opportunities.
+- Monitor return and cancellation patterns to identify areas for improvement.
+- Review monthly sales and profit trends to understand business performance.
+- Analyze state-wise performance to identify strong and weak markets.
+- Evaluate payment and fulfilment methods to understand their contribution to sales and profit.
 
-9. Project Folder Structure
+## 10. Project Folder Structure
 
 ```text
 Amazon-India-Sales-Dashboard/
@@ -129,29 +127,34 @@ Amazon-India-Sales-Dashboard/
 │   └── Amazon Sales Data India (1).xlsx
 │
 └── Screenshot/
-    ├── dashboard.pdf
-    └── dashboard.png
+    ├── dashboard.png
+    └── dashboard.pdf
 ```
-10. How to Use the Dashboard
 
-1. Open the Excel dashboard file from the Dashboard folder.
-2. Use the slicers to filter the required information.
-3. Select a category, state, fulfilment method, or payment method.
-4. Use the Order Month Timeline to explore performance over time.
-5. Observe the changes in KPI cards and charts.
+## 11. How to Use the Dashboard
 
-11. Limitations
+1. Download and open the Excel dashboard file.
+2. Explore the KPI cards to understand overall business performance.
+3. Use the slicers to filter data by category, state, fulfilment, and payment method.
+4. Use the timeline to explore monthly performance.
+5. Observe how the charts and KPI values change based on the selected filters.
+
+## 12. Limitations
 
 - The analysis is based on the available dataset.
-- Sales figures use the provided Total Sales field and are not adjusted for returns or cancellations.
-- The dashboard represents the supplied dataset and does not show real-time Amazon business performance.
+- Sales values represent the recorded Total Sales field and are not adjusted for returns or cancellations.
+- The dashboard does not represent real-time Amazon business performance.
 
-12. Conclusion
+## 13. Conclusion
 
-This project transforms Amazon India sales data into meaningful business insights through an interactive Excel dashboard. It provides a clear overview of sales, profitability, products, order status, payment methods, fulfilment, and geographic performance, supporting better data-driven business decisions.
+This project demonstrates how Microsoft Excel can be used to analyze sales data and develop an interactive business dashboard.
+
+By combining KPIs, Pivot Tables, Pivot Charts, and interactive filters, the project provides a clear understanding of sales, profit, product performance, order status, payment methods, fulfilment methods, and geographic performance.
+
+The dashboard helps transform raw data into meaningful insights that support better business understanding and decision-making.
 
 ---
 
-Developed by Mythili U
+**Developed by Mythili U**
 
-Amazon India | Sales & Profit Analysis
+*Amazon India | Sales & Profit Analysis*
